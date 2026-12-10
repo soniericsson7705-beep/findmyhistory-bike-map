@@ -1,0 +1,24 @@
+# Секреты и локальные настройки
+.env
+.maptiler_key
+.telegram_token
+.telegram_allowed
+.telegram_web_secret
+.telegram_alerts.json
+
+# Данные и результаты сборки
+log/
+logs/
+bike_map.html
+bike_status.json
+*.csv
+
+# Окружение и служебные файлы
+.venv/
+bin/
+__pycache__/
+*.pyc
+*.bak
+make_map_BACKUP_*.py
+*.command
+.DS_Store
